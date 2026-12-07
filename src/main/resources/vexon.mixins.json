@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "package": "com.vexon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractClientPlayerEntityMixin",
+    "CameraMixin",
+    "ChatHudMixin",
+    "ChatScreenMixin",
+    "ClientConnectionMixin",
+    "ClientPlayerEntityMixin",
+    "ClientWorldMixin",
+    "EntityMixin",
+    "EntityRendererMixin",
+    "GameRendererMixin",
+    "HandledScreenAccessor",
+    "InGameHudMixin",
+    "InputAccessor",
+    "KeyboardInputMixin",
+    "LabelCommandRendererMixin",
+    "LightningEntityRendererMixin",
+    "LivingEntityMixin",
+    "MinecraftClientAccessor",
+    "MinecraftClientAttackMixin",
+    "MouseMixin",
+    "PlayerEntityRendererMixin",
+    "PlayerListEntryMixin",
+    "PlayerListHudMixin",
+    "TextRendererMixin",
+    "VexonMenuKeyboardMixin",
+    "WeatherRenderingMixin",
+    "WorldMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
