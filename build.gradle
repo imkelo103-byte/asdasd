@@ -21,7 +21,7 @@ dependencies {
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
 	// Discord rich presence (bundled into the jar)
-	implementation include("com.github.MeteorDevelopment:discord-ipc:e29d6d8")
+	    implementation include("io.github.cdagaming:DiscordIPC:0.11.3")
 	implementation include("org.json:json:20171018")
 }
 
